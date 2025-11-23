@@ -1,0 +1,98 @@
+@use "../abstracts/" as *;
+
+/*
+--------------------|📝 : Lesson
+*/
+
+.lesson-page {
+  &__lesson-video {
+    padding: 6rem 1.6rem;
+    width: 100%;
+    @include flex(0, center, center);
+
+    video {
+      width: 90rem;
+      height: auto;
+      border-radius: 2rem;
+    }
+  }
+
+  &__wait {
+    font-size: 2rem;
+    color: $color-white;
+  }
+
+  &__lesson-questions {
+    padding-bottom: 6rem;
+    @include flex(2, center, center, column);
+  }
+
+  &__btn-start {
+    width: 14rem;
+    text-decoration: none;
+    appearance: button;
+    background-color: #1899d6;
+    border: solid transparent;
+    border-radius: 1.6rem;
+    border-width: 0 0 0.4rem;
+    box-sizing: border-box;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Lalezar", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    outline: none;
+    overflow: visible;
+    padding: 1.3rem 1.6rem;
+    text-align: center;
+    text-transform: uppercase;
+    touch-action: manipulation;
+    transform: translateZ(0);
+    transition: filter 0.2s;
+    user-select: none;
+    -webkit-user-select: none;
+    vertical-align: middle;
+    white-space: nowrap;
+
+    &:after {
+      background-clip: padding-box;
+      background-color: #1cb0f6;
+      border: solid transparent;
+      border-radius: 1.6rem;
+      border-width: 0 0 0.4rem;
+      bottom: -0.4rem;
+      content: "";
+      left: 0;
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: -1;
+    }
+
+    &,
+    &:focus {
+      user-select: auto;
+    }
+
+    &:hover:not(:disabled) {
+      filter: brightness(1.1);
+      -webkit-filter: brightness(1.1);
+    }
+
+    &:disabled {
+      cursor: auto;
+    }
+
+    &:active {
+      border-width: 0.4rem 0 0;
+      background: none;
+    }
+  }
+
+  &__exercise {
+    font-size: 2rem;
+    color: $color-white;
+  }
+}

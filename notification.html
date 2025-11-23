@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style></style>
+  </head>
+
+  <body></body>
+</html>
+
+<script>
+  function notification(mode, Content) {
+    let liclass = "";
+    switch (mode) {
+      case "description&title":
+        liclass = "title-desc";
+        break;
+    }
+    let notification = document.getElementById("notification");
+    // ---------------|creating new li|--------------//
+    let li = document.createElement("li");
+    li.innerHTML = Content;
+    li.setAttribute("class", liclass + " bounceInRight  animated ");
+    notification.appendChild(li);
+    // ---------------|removing li|--------------//
+    setTimeout(function () {
+      li.classList.add("bounceOutRight");
+    }, 5000);
+    setTimeout(function () {
+      li.remove();
+    }, 8000);
+  }
+</script>

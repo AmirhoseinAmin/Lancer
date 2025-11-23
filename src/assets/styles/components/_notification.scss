@@ -1,0 +1,80 @@
+@use "../abstracts/" as *;
+
+/*
+--------------------|📝 : Notification
+*/
+#notification {
+  padding-top: 30px;
+  gap: 5px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  gap: 30px;
+  top: 0;
+  right: 50px;
+  z-index: 9999;
+}
+
+#notification li {
+  padding: 20px;
+  background-color: $color-primary;
+  width: 100%;
+  font-size: 20px;
+  color: $color-white;
+  border-radius: 15px;
+}
+
+.animated {
+  animation-duration: 2s;
+  animation-fill-mode: both;
+}
+
+@keyframes bounceInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(2000px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateX(-30px);
+  }
+
+  80% {
+    transform: translateX(10px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.bounceInRight {
+  animation-name: bounceInRight;
+}
+
+@keyframes bounceOutRight {
+  0% {
+    transform: translateX(0);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translateX(-20px);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(2000px);
+  }
+}
+
+.bounceOutRight {
+  animation-name: bounceOutRight;
+}
+
+.title-desc {
+  width: 400px !important;
+  padding: 10px 20px !important;
+}

@@ -1,0 +1,28 @@
+/*
+--------------------|📝 : Base 
+*/
+
+@use "base/base";
+@use "base/typography";
+
+/*
+--------------------|📝 : Components 
+*/
+
+@use "components/header";
+@use "components/notification";
+
+/*
+--------------------|📝 : Layout 
+*/
+
+/*
+--------------------|📝 : Pages 
+*/
+
+@use "pages/login";
+@use "pages/signup";
+@use "pages/home";
+@use "pages/lesson";
+@use "pages/quiz";
+@use "pages/quizPage";

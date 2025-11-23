@@ -1,0 +1,12 @@
+@use "../abstracts/" as *;
+
+/*
+--------------------|📝 : Quiz
+*/
+
+.quiz {
+  &__content {
+    padding: 2rem 1.6rem;
+    @include flex(0, center, center, column);
+  }
+}

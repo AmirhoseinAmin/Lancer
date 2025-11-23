@@ -1,0 +1,114 @@
+@use "../abstracts/" as *;
+
+/*
+--------------------|📝 : SignUp
+*/
+
+.signup {
+  max-width: 100%;
+  height: 100vh;
+  @include flex(0, center, center);
+
+  &__box {
+    @include flex(0, center, center, column);
+  }
+
+  &__header {
+    margin-bottom: 2.4rem;
+    font-size: 3rem;
+    color: $color-white;
+  }
+
+  &__form {
+    margin-bottom: 2.4rem;
+    @include flex(1.6, center, center, column);
+  }
+
+  &__input {
+    width: 40rem;
+    @include respond(tab-port) {
+      width: 30rem;
+    }
+    height: 5rem;
+    padding: 0 1.2rem;
+    font-size: 1.6rem;
+    color: $color-white;
+    border: none;
+    border-radius: 1.2rem;
+    background-color: $color-black-light-1;
+    border: 0.2rem solid $color-gray;
+
+    &:focus {
+      outline: none;
+      border-color: $color-primary;
+    }
+
+    &::placeholder {
+      color: $color-white;
+      font-family: "Lalezar", sans-serif;
+    }
+  }
+
+  &__btn {
+    width: 100%;
+    appearance: button;
+    background-color: #1899d6;
+    border: solid transparent;
+    border-radius: 1.6rem;
+    border-width: 0 0 0.4rem;
+    box-sizing: border-box;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Lalezar", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    outline: none;
+    overflow: visible;
+    padding: 1.3rem 1.6rem;
+    text-align: center;
+    text-transform: uppercase;
+    touch-action: manipulation;
+    transform: translateZ(0);
+    transition: filter 0.2s;
+    user-select: none;
+    -webkit-user-select: none;
+    vertical-align: middle;
+    white-space: nowrap;
+
+    &:after {
+      background-clip: padding-box;
+      background-color: #1cb0f6;
+      border: solid transparent;
+      border-radius: 1.6rem;
+      border-width: 0 0 0.4rem;
+      bottom: -0.4rem;
+      content: "";
+      left: 0;
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: -1;
+    }
+
+    &,
+    &:focus {
+      user-select: auto;
+    }
+
+    &:hover:not(:disabled) {
+      filter: brightness(1.1);
+      -webkit-filter: brightness(1.1);
+    }
+
+    &:disabled {
+      cursor: auto;
+    }
+
+    &:active {
+      border-width: 0.4rem 0 0;
+      background: none;
+    }
+  }
+}

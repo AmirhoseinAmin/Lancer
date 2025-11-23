@@ -1,0 +1,91 @@
+@use "../abstracts/" as *;
+
+/*
+--------------------|📝 : Home
+*/
+
+.header {
+  height: 6rem;
+  padding: 0.4rem 1.6rem;
+  @include flex(0, center, space-between);
+  border-bottom: 2px solid $color-gray;
+
+  &__profile-box {
+    @include flex(2, center, space-between);
+  }
+
+  &__avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 100%;
+  }
+
+  &__username {
+    font-size: 1.6rem;
+    color: $color-white;
+  }
+
+  &__logout-btn {
+    width: 6rem;
+    appearance: button;
+    background-color: #b33535;
+    border: solid transparent;
+    border-radius: 1.6rem;
+    border-width: 0 0 0.4rem;
+    box-sizing: border-box;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Lalezar", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    outline: none;
+    overflow: visible;
+    padding: 0.6rem 1.2rem;
+    text-align: center;
+    text-transform: uppercase;
+    touch-action: manipulation;
+    transform: translateZ(0);
+    transition: filter 0.2s;
+    user-select: none;
+    -webkit-user-select: none;
+    vertical-align: middle;
+    white-space: nowrap;
+    text-decoration: none;
+
+    &:after {
+      background-clip: padding-box;
+      background-color: #ff4b4b;
+      border: solid transparent;
+      border-radius: 1.6rem;
+      border-width: 0 0 0.4rem;
+      bottom: -0.4rem;
+      content: "";
+      left: 0;
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: -1;
+    }
+
+    &,
+    &:focus {
+      user-select: auto;
+    }
+
+    &:hover:not(:disabled) {
+      filter: brightness(1.1);
+      -webkit-filter: brightness(1.1);
+    }
+
+    &:disabled {
+      cursor: auto;
+    }
+
+    &:active {
+      border-width: 0.4rem 0 0;
+      background: none;
+    }
+  }
+}
