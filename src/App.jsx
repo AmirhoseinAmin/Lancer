@@ -5,6 +5,7 @@ import SignUp from "./pages/SignUp";
 import Lesson from "./pages/Lesson";
 import Quiz from "./pages/Quiz";
 import Notification from "./components/Notification";
+import Score from "./pages/_Score";
 
 function ProtectedRoute({ children }) {
   const token = localStorage.getItem('token');
@@ -19,6 +20,7 @@ function App() {
         <Route path="/signup" element={<SignUp />} />
         <Route path="/lesson/:lessonId" element={<Lesson />} />
         <Route path="/quiz/:lessonId" element={<Quiz />} />
+        <Route path="/score" element={<Score />} />
 
         <Route
           path="/home"
